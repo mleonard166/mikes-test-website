@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T17:35:36+00:00",
+  "last_updated": "2026-11-29T23:53:58+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
@@ -11,7 +11,7 @@
       "lifts_open": "5",
       "lifts_total": "4",
       "surface": "N/A",
-      "temperature": "49\u00b0F",
+      "temperature": "N/A",
       "error": null,
       "name": "Black Mountain",
       "location": "Jackson, NH",
