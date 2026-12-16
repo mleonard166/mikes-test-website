@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T05:50:42+00:00",
+  "last_updated": "2026-12-16T16:58:20+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
@@ -58,7 +58,7 @@
       "trails_total": "N/A",
       "lifts_open": "N/A",
       "lifts_total": "N/A",
-      "surface": "Machine Groomed",
+      "surface": "N/A",
       "temperature": "N/A",
       "error": null,
       "name": "Wildcat Mountain",
@@ -74,7 +74,7 @@
       "trails_total": "63",
       "lifts_open": "N/A",
       "lifts_total": "9",
-      "surface": "Variable Conditions",
+      "surface": "Machine Groomed",
       "temperature": "N/A",
       "error": null,
       "name": "Bretton Woods",
