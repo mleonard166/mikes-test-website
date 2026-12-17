@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T12:45:07+00:00",
+  "last_updated": "2026-12-17T19:38:09+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
@@ -19,9 +19,9 @@
     },
     "cranmore": {
       "status": "Closed",
-      "base_depth": "N/A",
+      "base_depth": "1\"",
       "new_snow_24h": "N/A",
-      "season_total": "93\"",
+      "season_total": "1\"",
       "trails_open": "N/A",
       "trails_total": "62",
       "lifts_open": "N/A",
