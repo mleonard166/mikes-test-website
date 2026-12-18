@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T19:38:09+00:00",
+  "last_updated": "2026-12-18T00:20:36+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
@@ -19,7 +19,7 @@
     },
     "cranmore": {
       "status": "Closed",
-      "base_depth": "1\"",
+      "base_depth": "N/A",
       "new_snow_24h": "N/A",
       "season_total": "1\"",
       "trails_open": "N/A",
@@ -90,7 +90,7 @@
       "trails_total": "N/A",
       "lifts_open": "N/A",
       "lifts_total": "9",
-      "surface": "N/A",
+      "surface": "Machine Groomed",
       "temperature": "N/A",
       "error": null,
       "name": "Cannon Mountain",
