@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T09:20:57+00:00",
+  "last_updated": "2026-12-18T17:35:57+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
@@ -74,7 +74,7 @@
       "trails_total": "63",
       "lifts_open": "N/A",
       "lifts_total": "9",
-      "surface": "Powder",
+      "surface": "Machine Groomed",
       "temperature": "N/A",
       "error": null,
       "name": "Bretton Woods",
