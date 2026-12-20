@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T04:35:23+00:00",
+  "last_updated": "2026-12-20T11:53:58+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
@@ -42,7 +42,7 @@
       "trails_total": "N/A",
       "lifts_open": "N/A",
       "lifts_total": "N/A",
-      "surface": "N/A",
+      "surface": "Machine Groomed",
       "temperature": "N/A",
       "error": null,
       "name": "Attitash Mountain",
@@ -115,7 +115,7 @@
     },
     "sunday_river": {
       "status": "Closed",
-      "base_depth": "0''",
+      "base_depth": "20''",
       "new_snow_24h": "N/A",
       "season_total": "N/A",
       "trails_open": "N/A",
