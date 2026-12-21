@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-21T14:48:11+00:00",
+  "last_updated": "2026-12-21T22:27:15+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
-      "base_depth": "48\"",
+      "base_depth": ".\"",
       "new_snow_24h": "N/A",
       "season_total": "134\"",
       "trails_open": "5",
@@ -21,7 +21,7 @@
       "status": "Closed",
       "base_depth": "N/A",
       "new_snow_24h": "N/A",
-      "season_total": "1\"",
+      "season_total": "5\"",
       "trails_open": "N/A",
       "trails_total": "62",
       "lifts_open": "N/A",
