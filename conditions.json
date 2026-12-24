@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T20:30:39+00:00",
+  "last_updated": "2026-12-24T01:16:44+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
@@ -58,7 +58,7 @@
       "trails_total": "N/A",
       "lifts_open": "N/A",
       "lifts_total": "N/A",
-      "surface": "Machine Groomed",
+      "surface": "N/A",
       "temperature": "N/A",
       "error": null,
       "name": "Wildcat Mountain",
