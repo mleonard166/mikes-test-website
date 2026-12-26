@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-26T09:39:08+00:00",
+  "last_updated": "2026-12-26T17:34:12+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
       "base_depth": ".\"",
       "new_snow_24h": "N/A",
       "season_total": "134\"",
-      "trails_open": "10",
+      "trails_open": "11",
       "trails_total": "47",
       "lifts_open": "5",
       "lifts_total": "4",
@@ -42,7 +42,7 @@
       "trails_total": "N/A",
       "lifts_open": "N/A",
       "lifts_total": "N/A",
-      "surface": "N/A",
+      "surface": "Machine Groomed",
       "temperature": "N/A",
       "error": null,
       "name": "Attitash Mountain",
@@ -74,7 +74,7 @@
       "trails_total": "63",
       "lifts_open": "N/A",
       "lifts_total": "9",
-      "surface": "Variable Conditions",
+      "surface": "Machine Groomed",
       "temperature": "N/A",
       "error": null,
       "name": "Bretton Woods",
