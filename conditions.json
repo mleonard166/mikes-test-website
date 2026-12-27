@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T12:57:00+00:00",
+  "last_updated": "2026-12-27T19:32:19+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
@@ -27,7 +27,7 @@
       "lifts_open": "N/A",
       "lifts_total": "7",
       "surface": "N/A",
-      "temperature": "N/A",
+      "temperature": "2\u00b0F",
       "error": null,
       "name": "Cranmore Mountain",
       "location": "North Conway, NH",
@@ -58,7 +58,7 @@
       "trails_total": "N/A",
       "lifts_open": "N/A",
       "lifts_total": "N/A",
-      "surface": "N/A",
+      "surface": "Machine Groomed",
       "temperature": "N/A",
       "error": null,
       "name": "Wildcat Mountain",
