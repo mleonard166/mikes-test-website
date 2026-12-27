@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-27T05:16:51+00:00",
+  "last_updated": "2026-12-27T12:57:00+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
       "base_depth": ".\"",
       "new_snow_24h": "N/A",
       "season_total": "134\"",
-      "trails_open": "11",
+      "trails_open": "12",
       "trails_total": "47",
       "lifts_open": "5",
       "lifts_total": "4",
@@ -90,7 +90,7 @@
       "trails_total": "N/A",
       "lifts_open": "N/A",
       "lifts_total": "9",
-      "surface": "Variable Conditions",
+      "surface": "Machine Groomed",
       "temperature": "N/A",
       "error": null,
       "name": "Cannon Mountain",
