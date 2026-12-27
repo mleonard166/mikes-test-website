@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T21:37:02+00:00",
+  "last_updated": "2026-12-27T05:16:51+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
@@ -27,7 +27,7 @@
       "lifts_open": "N/A",
       "lifts_total": "7",
       "surface": "N/A",
-      "temperature": "2\u00b0F",
+      "temperature": "N/A",
       "error": null,
       "name": "Cranmore Mountain",
       "location": "North Conway, NH",
