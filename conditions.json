@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T05:51:00+00:00",
+  "last_updated": "2026-12-30T13:57:39+00:00",
   "mountains": {
     "black_mountain": {
       "status": "Open",
@@ -11,7 +11,7 @@
       "lifts_open": "5",
       "lifts_total": "4",
       "surface": "N/A",
-      "temperature": "12\u00b0F",
+      "temperature": "N/A",
       "error": null,
       "name": "Black Mountain",
       "location": "Jackson, NH",
@@ -58,7 +58,7 @@
       "trails_total": "N/A",
       "lifts_open": "N/A",
       "lifts_total": "N/A",
-      "surface": "Machine Groomed",
+      "surface": "Packed Powder",
       "temperature": "N/A",
       "error": null,
       "name": "Wildcat Mountain",
